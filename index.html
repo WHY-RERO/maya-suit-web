@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maya Süit · Karaman</title>
+  <meta name="description" content="Maya Süit Karaman: Kirişçi Mahallesi'nde, Yunus Emre Camii'nin yanında 16 süitli butik konaklama.">
+  <meta name="theme-color" content="#14110f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-mark">
+    <span class="mono">M</span>
+    <span class="loader-name">MAYA SÜİT</span>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wifi" viewBox="0 0 48 48"><path d="M6 18a26 26 0 0 1 36 0M12 25a17 17 0 0 1 24 0M18 32a8 8 0 0 1 12 0"/><circle cx="24" cy="38" r="1.6"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 48 48"><path d="M9 20h26v8a11 11 0 0 1-11 11h-4A11 11 0 0 1 9 28z"/><path d="M35 23h3a4 4 0 0 1 0 8h-4M17 8c-2 3 2 5 0 8M24 8c-2 3 2 5 0 8"/></symbol>
+  <symbol id="i-key" viewBox="0 0 48 48"><circle cx="16" cy="24" r="8"/><path d="M24 24h18M36 24v6M41 24v4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 43s13-12.5 13-23a13 13 0 0 0-26 0c0 10.5 13 23 13 23z"/><circle cx="24" cy="20" r="4.5"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 48 48"><path d="M5 36V12M5 28h38v8M43 28v-5a6 6 0 0 0-6-6H22v11"/><circle cx="13.5" cy="22" r="3.5"/></symbol>
+  <symbol id="i-car" viewBox="0 0 48 48"><path d="M8 31v-6l4-9h24l4 9v6zM8 31v5M40 31v5M8 25h32"/><circle cx="15" cy="28" r="1"/><circle cx="33" cy="28" r="1"/></symbol>
+  <symbol id="i-air" viewBox="0 0 48 48"><path d="M24 6v36M8.4 15l31.2 18M8.4 33l31.2-18M19 9l5 4 5-4M19 39l5-4 5 4"/></symbol>
+  <symbol id="i-lift" viewBox="0 0 48 48"><rect x="10" y="5" width="28" height="38" rx="2"/><path d="M24 5v38M15 20l3-4 3 4M27 28l3 4 3-4"/></symbol>
+  <symbol id="i-wash" viewBox="0 0 48 48"><rect x="9" y="5" width="30" height="38" rx="3"/><path d="M9 13h30"/><circle cx="24" cy="28" r="9"/><path d="M17 29c3-2 5 2 7 0s5-2 7 0"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 48 48"><path d="M8 24h32M30 14l10 10-10 10"/></symbol>
+  <symbol id="i-close" viewBox="0 0 48 48"><path d="M12 12l24 24M36 12L12 36"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <nav class="nav-side">
+      <a href="#suitler">Suitler</a>
+      <a href="#deneyim">Deneyim</a>
+      <a href="#karaman">Karaman</a>
+    </nav>
+    <a href="#top" class="brand" aria-label="Maya Süit ana sayfa">
+      <span class="mono">M</span>
+      <span class="brand-text">MAYA SÜİT<small>KARAMAN</small></span>
+    </a>
+    <nav class="nav-side right">
+      <a href="#iletisim">İletişim</a>
+      <a href="#rezervasyon" class="nav-cta">Rezervasyon</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menü"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <a href="#suitler">Suitler</a>
+  <a href="#deneyim">Deneyim</a>
+  <a href="#karaman">Karaman</a>
+  <a href="#iletisim">İletişim</a>
+  <a href="#rezervasyon" class="drawer-cta">Rezervasyon</a>
+</div>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-media" id="heroMedia" style="background-image:url('img/hatuniye2.jpg')"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="kicker"><span class="line"></span>Karaman · Kirişçi Mahallesi</p>
+    <h1 class="hero-title">
+      <span class="split-line"><span>Taşın hafızası,</span></span>
+      <span class="split-line"><span><em>suitin huzuru.</em></span></span>
+    </h1>
+    <p class="hero-sub">Karamanoğulları'nın başkentinde, Yunus Emre Camii'nin hemen yanında, yalnızca on altı süitlik bir sükûnet.</p>
+  </div>
+
+  <form class="quickbook" id="quickBook">
+    <label><span>Giriş</span><input type="date" name="giris" required></label>
+    <label><span>Çıkış</span><input type="date" name="cikis" required></label>
+    <label><span>Misafir</span>
+      <select name="kisi"><option>1 Yetişkin</option><option selected>2 Yetişkin</option><option>3 Kişi</option><option>4 Kişi</option><option>5+ Kişi</option></select>
+    </label>
+    <button type="submit">Müsaitlik <svg><use href="#i-arrow"/></svg></button>
+  </form>
+
+  <a href="#hikaye" class="scroll-cue" aria-label="Aşağı kaydır"><span></span></a>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>16 Süit</span><i>✦</i><span>Yunus Emre Camii'ne 150 m</span><i>✦</i><span>Otopark</span><i>✦</i><span>Klima &amp; Isıtma</span><i>✦</i><span>Asansör</span><i>✦</i><span>Tarihi Merkez</span><i>✦</i>
+    <span>16 Süit</span><i>✦</i><span>Yunus Emre Camii'ne 150 m</span><i>✦</i><span>Otopark</span><i>✦</i><span>Klima &amp; Isıtma</span><i>✦</i><span>Asansör</span><i>✦</i><span>Tarihi Merkez</span><i>✦</i>
+  </div>
+</div>
+
+<section class="story" id="hikaye">
+  <div class="wrap story-grid">
+    <div class="story-text reveal">
+      <p class="eyebrow"><b>01</b> Hoş geldiniz</p>
+      <h2>Şehrin en eski sokaklarında,<br><em>en yeni konfor.</em></h2>
+      <p>Maya Süit, Karaman'ın tarihi dokusunun tam ortasında, Kirişçi Mahallesi'nde Yunus Emre Camii'nin hemen yanında yer alır. Kale, medrese ve çarşı birkaç dakika uzağınızda; odanızın kapısı kapandığında ise yalnızca sessizlik kalır.</p>
+      <p>On altı süitimiz; mermer dokulu duvarları, sıcak ahşap zeminleri ve yumuşak ışıklarıyla evinizin rahatlığını otel konforuyla buluşturur.</p>
+      <div class="signature">Maya Süit Ailesi</div>
+    </div>
+    <div class="story-media">
+      <figure class="sm-a reveal" data-speed="-0.06"><img src="img/otel/maya-1.jpg" alt="Maya Süit otel girişi, gece" loading="lazy"></figure>
+      <figure class="sm-b reveal" data-speed="0.08"><img src="img/otel/maya-2.jpg" alt="Maya Süit logosu" loading="lazy"></figure>
+      <div class="sm-badge reveal"><strong>16</strong><span>süit</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="suites" id="suitler">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><b>02</b> Konaklama</p>
+      <h2>Süitlerimize <em>bir bakış</em></h2>
+    </header>
+
+    <article class="suite reveal">
+      <button class="suite-media zoom" data-full="img/otel/maya-3.jpg"><img src="img/otel/maya-3.jpg" alt="Maya Süit oturma alanı: mermer desenli duvar, TV ve krem kanepe" loading="lazy"></button>
+      <div class="suite-info">
+        <span class="suite-no">I</span>
+        <h3>Oturma Alanı</h3>
+        <p>Mermer dokulu duvarlar, aydınlatmalı ayna ve yumuşak krem tonlarda kanepe. Gün sonunda dinlenmek ya da misafir ağırlamak için ayrı bir yaşam alanı.</p>
+        <ul class="specs"><li>Duvar TV</li><li>Kanepe</li><li>Klima</li></ul>
+        <a href="#rezervasyon" class="link-arrow">Müsaitlik sorun <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="suite flip reveal">
+      <button class="suite-media zoom" data-full="img/otel/maya-6.jpg"><img src="img/otel/maya-6.jpg" alt="Maya Süit yatak odası, çift kişilik yatak" loading="lazy"></button>
+      <div class="suite-info">
+        <span class="suite-no">II</span>
+        <h3>Yatak Odası</h3>
+        <p>Beyaz nevresimlerle hazırlanmış çift kişilik yatak ve sıcak ahşap detaylar. Şehrin ortasında olduğunuzu unutturan sakin bir uyku.</p>
+        <ul class="specs"><li>Çift Kişilik Yatak</li><li>Isıtma</li><li>Banyo Malzemeleri</li></ul>
+        <a href="#rezervasyon" class="link-arrow">Müsaitlik sorun <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="suite reveal">
+      <button class="suite-media zoom" data-full="img/otel/maya-5.jpg"><img src="img/otel/maya-5.jpg" alt="Maya Süit salon, kanepe ve sehpa" loading="lazy"></button>
+      <div class="suite-info">
+        <span class="suite-no">III</span>
+        <h3>Ferah Salon</h3>
+        <p>Gizli tavan aydınlatması, ahşap zemin ve geniş yerleşim. Uzun konaklamalarda bile kendinizi evinizde hissedeceğiniz bir düzen.</p>
+        <ul class="specs"><li>Su Isıtıcısı</li><li>Ahşap Zemin</li><li>Sigarasız</li></ul>
+        <a href="#rezervasyon" class="link-arrow">Müsaitlik sorun <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+
+    <div class="mini-gallery reveal">
+      <button class="zoom" data-full="img/otel/maya-1.jpg"><img src="img/otel/maya-1.jpg" alt="Otel girişi" loading="lazy"></button>
+      <button class="zoom" data-full="img/otel/maya-4.jpg"><img src="img/otel/maya-4.jpg" alt="Oturma alanı, farklı açı" loading="lazy"></button>
+      <button class="zoom" data-full="img/otel/maya-2.jpg"><img src="img/otel/maya-2.jpg" alt="Maya Süit logosu" loading="lazy"></button>
+      <button class="zoom" data-full="img/otel/maya-6.jpg"><img src="img/otel/maya-6.jpg" alt="Yatak odası" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="experience" id="deneyim">
+  <div class="exp-media reveal">
+    <img src="img/otel/maya-4.jpg" alt="Maya Süit oturma alanı" loading="lazy">
+  </div>
+  <div class="exp-content">
+    <p class="eyebrow light"><b>03</b> Olanaklar</p>
+    <h2>Ayrıntılarda<br><em>gizli özen.</em></h2>
+    <div class="amenities">
+      <div class="am reveal"><svg><use href="#i-air"/></svg><h4>Klima &amp; Isıtma</h4><p>Her mevsim odanızın ısısı sizin elinizde.</p></div>
+      <div class="am reveal"><svg><use href="#i-wifi"/></svg><h4>Wi-Fi</h4><p>Ortak alanlarda ücretsiz kablosuz internet.</p></div>
+      <div class="am reveal"><svg><use href="#i-car"/></svg><h4>Otopark</h4><p>Aracınız için park imkânı.</p></div>
+      <div class="am reveal"><svg><use href="#i-lift"/></svg><h4>Asansör</h4><p>Tüm katlara kolay erişim.</p></div>
+      <div class="am reveal"><svg><use href="#i-cup"/></svg><h4>Su Isıtıcısı</h4><p>Odanızda çayınız, kahveniz her an hazır.</p></div>
+      <div class="am reveal"><svg><use href="#i-wash"/></svg><h4>Çamaşırhane</h4><p>Uzun konaklamalar için çamaşır hizmeti.</p></div>
+    </div>
+    <dl class="policy">
+      <div><dt>Giriş</dt><dd>12:00'dan itibaren</dd></div>
+      <div><dt>Çıkış</dt><dd>10:00'a kadar</dd></div>
+      <div><dt>Evcil hayvan</dt><dd>Kabul edilmez</dd></div>
+      <div><dt>Sigara</dt><dd>Tesis genelinde içilmez</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap reveal">
+    <span class="quote-mark">“</span>
+    <blockquote>Gelin tanış olalım,<br>işi kolay kılalım.<br><em>Sevelim sevilelim,</em><br>dünya kimseye kalmaz.</blockquote>
+    <cite>— Yunus Emre</cite>
+  </div>
+</section>
+
+<section class="city" id="karaman">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><b>04</b> Çevrede</p>
+      <h2>Karaman'ı <em>adım adım</em> keşfedin</h2>
+    </header>
+    <div class="mosaic">
+      <button class="tile t1 reveal" data-full="img/hatuniye-portal.jpg">
+        <img src="img/hatuniye-portal.jpg" alt="Hatuniye Medresesi taç kapısı" loading="lazy">
+        <span class="tile-cap"><small>XIV. yüzyıl</small>Hatuniye Medresesi</span>
+      </button>
+      <button class="tile t2 reveal" data-full="img/kale2.jpg">
+        <img src="img/kale2.jpg" alt="Karaman Kalesi" loading="lazy">
+        <span class="tile-cap"><small>Şehrin tacı</small>Karaman Kalesi</span>
+      </button>
+      <button class="tile t3 reveal" data-full="img/yunus-emre-camii.jpg">
+        <img src="img/yunus-emre-camii.jpg" alt="Yunus Emre Camii" loading="lazy">
+        <span class="tile-cap"><small>150 m · Komşumuz</small>Yunus Emre Camii</span>
+      </button>
+      <button class="tile t4 reveal" data-full="img/kale-ic.jpg">
+        <img src="img/kale-ic.jpg" alt="Karaman Kalesi iç avlusu" loading="lazy">
+        <span class="tile-cap"><small>Kale içi</small>Açık Hava Tiyatrosu</span>
+      </button>
+      <button class="tile t5 reveal" data-full="img/kale.jpg">
+        <img src="img/kale.jpg" alt="Karaman Kalesi burçları" loading="lazy">
+        <span class="tile-cap"><small>Burçlar</small>Kale Surları</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="rezervasyon">
+  <div class="booking-bg" style="background-image:url('img/hatuniye.jpg')"></div>
+  <div class="wrap booking-grid">
+    <div class="booking-intro reveal">
+      <p class="eyebrow light"><b>05</b> Rezervasyon</p>
+      <h2>Konaklamanızı<br><em>birlikte planlayalım.</em></h2>
+      <p>Formu doldurun; talebiniz hazır bir mesaj olarak WhatsApp üzerinden doğrudan resepsiyonumuza ulaşsın. En kısa sürede size dönüş yapalım.</p>
+    </div>
+    <form class="bform reveal" id="bookingForm" novalidate>
+      <div class="field"><input name="ad" id="f-ad" placeholder=" " required><label for="f-ad">Ad Soyad</label></div>
+      <div class="field"><input name="tel" id="f-tel" type="tel" placeholder=" " required><label for="f-tel">Telefon</label></div>
+      <div class="field"><input name="giris" id="f-giris" type="date" required><label for="f-giris" class="fixed">Giriş</label></div>
+      <div class="field"><input name="cikis" id="f-cikis" type="date" required><label for="f-cikis" class="fixed">Çıkış</label></div>
+      <div class="field"><select name="kisi" id="f-kisi"><option>1 Yetişkin</option><option selected>2 Yetişkin</option><option>3 Kişi</option><option>4 Kişi</option><option>5+ Kişi</option></select><label for="f-kisi" class="fixed">Misafir</label></div>
+      <div class="field"><select name="oda" id="f-oda"><option>1 Süit</option><option>2 Süit</option><option>3+ Süit</option></select><label for="f-oda" class="fixed">Süit Sayısı</label></div>
+      <div class="field full"><textarea name="not" id="f-not" rows="2" placeholder=" "></textarea><label for="f-not">Özel istekleriniz</label></div>
+      <button class="btn-gold full" type="submit">Talebi Gönder <svg><use href="#i-arrow"/></svg></button>
+      <p class="form-msg full" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="iletisim">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <p class="eyebrow"><b>06</b> İletişim</p>
+      <h2>Sizi <em>bekliyoruz.</em></h2>
+      <dl>
+        <dt>Adres</dt>
+        <dd>Kirişçi Mah. Kemal Kaynaş Cad. No:16/C<br>Yunus Emre Camii yanı, Karaman Merkez</dd>
+        <dt>Telefon</dt>
+        <dd><a href="tel:+903380000000">+90 (338) 000 00 00</a></dd>
+        <dt>Ruhsat No</dt>
+        <dd>2023-70-0008</dd>
+        <dt>E-posta</dt>
+        <dd><a href="mailto:info@mayasuit.com">info@mayasuit.com</a></dd>
+      </dl>
+      <a class="link-arrow" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Yunus+Emre+Caddesi+Kiri%C5%9F%C3%A7i+Karaman">Yol tarifi al <svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="map reveal">
+      <iframe title="Maya Süit konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Yunus%20Emre%20Caddesi%20Kiri%C5%9F%C3%A7i%20Karaman&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-brand">
+      <span class="mono">M</span>
+      <p>MAYA SÜİT</p>
+      <small>Karaman</small>
+    </div>
+    <nav class="foot-nav">
+      <a href="#suitler">Suitler</a><a href="#deneyim">Deneyim</a><a href="#karaman">Karaman</a><a href="#rezervasyon">Rezervasyon</a><a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="foot-bottom">
+      <span>© <span id="yil"></span> Maya Süit Karaman</span>
+      <details>
+        <summary>Görsel kaynakları</summary>
+        <p>Karaman Kalesi, Yunus Emre Camii ve Hatuniye Medresesi fotoğrafları: Dosseman, Kpisimon ve diğer yazarlar — Wikimedia Commons, CC BY-SA 3.0 / 4.0. Otel fotoğrafları: Maya Süit.</p>
+      </details>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">
+  <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.2 2.8 6.5 6.5 0 0 0 1.4 3.4 14.8 14.8 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Kapat"><svg><use href="#i-close"/></svg></button>
+  <img id="lbImg" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
